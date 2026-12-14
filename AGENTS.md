@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep PAWCONNECT sections as TanStack file routes and share recurring presentation through `src/components` so each page remains independently reachable without duplicating the design system.
+- Keep demo dog/task data and pure filter/status updates in `src/lib` so the frontend-only prototype stays testable without service calls.
